@@ -13138,6 +13138,673 @@
       no-loc:
         - UserDetails
       items: []
+- name: '@azure/arm-machinelearningcompute'
+  no-loc:
+    - '@azure/arm-machinelearningcompute'
+  items:
+    - name: Overview
+      uid: '@azure/arm-machinelearningcompute'
+    - uid: '@azure/arm-machinelearningcompute.MachineLearningCompute'
+      name: MachineLearningCompute
+      no-loc:
+        - MachineLearningCompute
+      items: []
+    - uid: '@azure/arm-machinelearningcompute.MachineLearningComputeManagementClient'
+      name: MachineLearningComputeManagementClient
+      no-loc:
+        - MachineLearningComputeManagementClient
+      items: []
+    - uid: >-
+        @azure/arm-machinelearningcompute.MachineLearningComputeManagementClientContext
+      name: MachineLearningComputeManagementClientContext
+      no-loc:
+        - MachineLearningComputeManagementClientContext
+      items: []
+    - uid: >-
+        @azure/arm-machinelearningcompute.MachineLearningComputeManagementMappers
+      name: MachineLearningComputeManagementMappers
+      no-loc:
+        - MachineLearningComputeManagementMappers
+      items: []
+    - name: MachineLearningComputeManagementModels
+      no-loc:
+        - MachineLearningComputeManagementModels
+      items:
+        - name: Overview
+          uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.AcsClusterProperties
+          name: AcsClusterProperties
+          no-loc:
+            - AcsClusterProperties
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.AgentVMSizeTypes
+          name: AgentVMSizeTypes
+          no-loc:
+            - AgentVMSizeTypes
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.AppInsightsCredentials
+          name: AppInsightsCredentials
+          no-loc:
+            - AppInsightsCredentials
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.AppInsightsProperties
+          name: AppInsightsProperties
+          no-loc:
+            - AppInsightsProperties
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.AutoScaleConfiguration
+          name: AutoScaleConfiguration
+          no-loc:
+            - AutoScaleConfiguration
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.AvailableOperations
+          name: AvailableOperations
+          no-loc:
+            - AvailableOperations
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.BaseResource
+          name: BaseResource
+          no-loc:
+            - BaseResource
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.CheckSystemServicesUpdatesAvailableResponse
+          name: CheckSystemServicesUpdatesAvailableResponse
+          no-loc:
+            - CheckSystemServicesUpdatesAvailableResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.CloudError
+          name: CloudError
+          no-loc:
+            - CloudError
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ClusterType
+          name: ClusterType
+          no-loc:
+            - ClusterType
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ContainerRegistryCredentials
+          name: ContainerRegistryCredentials
+          no-loc:
+            - ContainerRegistryCredentials
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ContainerRegistryProperties
+          name: ContainerRegistryProperties
+          no-loc:
+            - ContainerRegistryProperties
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ContainerServiceCredentials
+          name: ContainerServiceCredentials
+          no-loc:
+            - ContainerServiceCredentials
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ErrorDetail
+          name: ErrorDetail
+          no-loc:
+            - ErrorDetail
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ErrorResponse
+          name: ErrorResponse
+          no-loc:
+            - ErrorResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ErrorResponseWrapper
+          name: ErrorResponseWrapper
+          no-loc:
+            - ErrorResponseWrapper
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.GlobalServiceConfiguration
+          name: GlobalServiceConfiguration
+          no-loc:
+            - GlobalServiceConfiguration
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.KubernetesClusterProperties
+          name: KubernetesClusterProperties
+          no-loc:
+            - KubernetesClusterProperties
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.MachineLearningComputeListAvailableOperationsResponse
+          name: MachineLearningComputeListAvailableOperationsResponse
+          no-loc:
+            - MachineLearningComputeListAvailableOperationsResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.MachineLearningComputeManagementClientOptions
+          name: MachineLearningComputeManagementClientOptions
+          no-loc:
+            - MachineLearningComputeManagementClientOptions
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationCluster
+          name: OperationalizationCluster
+          no-loc:
+            - OperationalizationCluster
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClusterCredentials
+          name: OperationalizationClusterCredentials
+          no-loc:
+            - OperationalizationClusterCredentials
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersBeginCreateOrUpdateResponse
+          name: OperationalizationClustersBeginCreateOrUpdateResponse
+          no-loc:
+            - OperationalizationClustersBeginCreateOrUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersBeginDeleteMethodOptionalParams
+          name: OperationalizationClustersBeginDeleteMethodOptionalParams
+          no-loc:
+            - OperationalizationClustersBeginDeleteMethodOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersCheckSystemServicesUpdatesAvailableResponse
+          name: >-
+            OperationalizationClustersCheckSystemServicesUpdatesAvailableResponse
+          no-loc:
+            - >-
+              OperationalizationClustersCheckSystemServicesUpdatesAvailableResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersCreateOrUpdateResponse
+          name: OperationalizationClustersCreateOrUpdateResponse
+          no-loc:
+            - OperationalizationClustersCreateOrUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersDeleteHeaders
+          name: OperationalizationClustersDeleteHeaders
+          no-loc:
+            - OperationalizationClustersDeleteHeaders
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersDeleteMethodOptionalParams
+          name: OperationalizationClustersDeleteMethodOptionalParams
+          no-loc:
+            - OperationalizationClustersDeleteMethodOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersDeleteResponse
+          name: OperationalizationClustersDeleteResponse
+          no-loc:
+            - OperationalizationClustersDeleteResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersGetResponse
+          name: OperationalizationClustersGetResponse
+          no-loc:
+            - OperationalizationClustersGetResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListByResourceGroupNextOptionalParams
+          name: OperationalizationClustersListByResourceGroupNextOptionalParams
+          no-loc:
+            - OperationalizationClustersListByResourceGroupNextOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListByResourceGroupNextResponse
+          name: OperationalizationClustersListByResourceGroupNextResponse
+          no-loc:
+            - OperationalizationClustersListByResourceGroupNextResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListByResourceGroupOptionalParams
+          name: OperationalizationClustersListByResourceGroupOptionalParams
+          no-loc:
+            - OperationalizationClustersListByResourceGroupOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListByResourceGroupResponse
+          name: OperationalizationClustersListByResourceGroupResponse
+          no-loc:
+            - OperationalizationClustersListByResourceGroupResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListBySubscriptionIdNextOptionalParams
+          name: OperationalizationClustersListBySubscriptionIdNextOptionalParams
+          no-loc:
+            - OperationalizationClustersListBySubscriptionIdNextOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListBySubscriptionIdNextResponse
+          name: OperationalizationClustersListBySubscriptionIdNextResponse
+          no-loc:
+            - OperationalizationClustersListBySubscriptionIdNextResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListBySubscriptionIdOptionalParams
+          name: OperationalizationClustersListBySubscriptionIdOptionalParams
+          no-loc:
+            - OperationalizationClustersListBySubscriptionIdOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListBySubscriptionIdResponse
+          name: OperationalizationClustersListBySubscriptionIdResponse
+          no-loc:
+            - OperationalizationClustersListBySubscriptionIdResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersListKeysResponse
+          name: OperationalizationClustersListKeysResponse
+          no-loc:
+            - OperationalizationClustersListKeysResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersUpdateResponse
+          name: OperationalizationClustersUpdateResponse
+          no-loc:
+            - OperationalizationClustersUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersUpdateSystemServicesHeaders
+          name: OperationalizationClustersUpdateSystemServicesHeaders
+          no-loc:
+            - OperationalizationClustersUpdateSystemServicesHeaders
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClustersUpdateSystemServicesResponse
+          name: OperationalizationClustersUpdateSystemServicesResponse
+          no-loc:
+            - OperationalizationClustersUpdateSystemServicesResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationalizationClusterUpdateParameters
+          name: OperationalizationClusterUpdateParameters
+          no-loc:
+            - OperationalizationClusterUpdateParameters
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OperationStatus
+          name: OperationStatus
+          no-loc:
+            - OperationStatus
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.OrchestratorType
+          name: OrchestratorType
+          no-loc:
+            - OrchestratorType
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.PaginatedOperationalizationClustersList
+          name: PaginatedOperationalizationClustersList
+          no-loc:
+            - PaginatedOperationalizationClustersList
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.Resource
+          name: Resource
+          no-loc:
+            - Resource
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ResourceOperation
+          name: ResourceOperation
+          no-loc:
+            - ResourceOperation
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ResourceOperationDisplay
+          name: ResourceOperationDisplay
+          no-loc:
+            - ResourceOperationDisplay
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ServiceAuthConfiguration
+          name: ServiceAuthConfiguration
+          no-loc:
+            - ServiceAuthConfiguration
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.ServicePrincipalProperties
+          name: ServicePrincipalProperties
+          no-loc:
+            - ServicePrincipalProperties
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.SslConfiguration
+          name: SslConfiguration
+          no-loc:
+            - SslConfiguration
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.Status
+          name: Status
+          no-loc:
+            - Status
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.StorageAccountCredentials
+          name: StorageAccountCredentials
+          no-loc:
+            - StorageAccountCredentials
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.StorageAccountProperties
+          name: StorageAccountProperties
+          no-loc:
+            - StorageAccountProperties
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.SystemService
+          name: SystemService
+          no-loc:
+            - SystemService
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.SystemServiceType
+          name: SystemServiceType
+          no-loc:
+            - SystemServiceType
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.UpdatesAvailable
+          name: UpdatesAvailable
+          no-loc:
+            - UpdatesAvailable
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningcompute.MachineLearningComputeManagementModels.UpdateSystemServicesResponse
+          name: UpdateSystemServicesResponse
+          no-loc:
+            - UpdateSystemServicesResponse
+          items: []
+    - uid: '@azure/arm-machinelearningcompute.OperationalizationClusters'
+      name: OperationalizationClusters
+      no-loc:
+        - OperationalizationClusters
+      items: []
+- name: '@azure/arm-machinelearningexperimentation'
+  no-loc:
+    - '@azure/arm-machinelearningexperimentation'
+  items:
+    - name: Overview
+      uid: '@azure/arm-machinelearningexperimentation'
+    - uid: '@azure/arm-machinelearningexperimentation.Accounts'
+      name: Accounts
+      no-loc:
+        - Accounts
+      items: []
+    - uid: '@azure/arm-machinelearningexperimentation.MLTeamAccountManagementClient'
+      name: MLTeamAccountManagementClient
+      no-loc:
+        - MLTeamAccountManagementClient
+      items: []
+    - uid: >-
+        @azure/arm-machinelearningexperimentation.MLTeamAccountManagementClientContext
+      name: MLTeamAccountManagementClientContext
+      no-loc:
+        - MLTeamAccountManagementClientContext
+      items: []
+    - uid: '@azure/arm-machinelearningexperimentation.MLTeamAccountManagementMappers'
+      name: MLTeamAccountManagementMappers
+      no-loc:
+        - MLTeamAccountManagementMappers
+      items: []
+    - name: MLTeamAccountManagementModels
+      no-loc:
+        - MLTeamAccountManagementModels
+      items:
+        - name: Overview
+          uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.Account
+          name: Account
+          no-loc:
+            - Account
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountListResult
+          name: AccountListResult
+          no-loc:
+            - AccountListResult
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountsCreateOrUpdateResponse
+          name: AccountsCreateOrUpdateResponse
+          no-loc:
+            - AccountsCreateOrUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountsGetResponse
+          name: AccountsGetResponse
+          no-loc:
+            - AccountsGetResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountsListByResourceGroupNextResponse
+          name: AccountsListByResourceGroupNextResponse
+          no-loc:
+            - AccountsListByResourceGroupNextResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountsListByResourceGroupResponse
+          name: AccountsListByResourceGroupResponse
+          no-loc:
+            - AccountsListByResourceGroupResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountsListNextResponse
+          name: AccountsListNextResponse
+          no-loc:
+            - AccountsListNextResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountsListResponse
+          name: AccountsListResponse
+          no-loc:
+            - AccountsListResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountsUpdateResponse
+          name: AccountsUpdateResponse
+          no-loc:
+            - AccountsUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.AccountUpdateParameters
+          name: AccountUpdateParameters
+          no-loc:
+            - AccountUpdateParameters
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.BaseResource
+          name: BaseResource
+          no-loc:
+            - BaseResource
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.CloudError
+          name: CloudError
+          no-loc:
+            - CloudError
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ErrorResponse
+          name: ErrorResponse
+          no-loc:
+            - ErrorResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.MLTeamAccountManagementClientOptions
+          name: MLTeamAccountManagementClientOptions
+          no-loc:
+            - MLTeamAccountManagementClientOptions
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.Operation
+          name: Operation
+          no-loc:
+            - Operation
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.OperationDisplay
+          name: OperationDisplay
+          no-loc:
+            - OperationDisplay
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.OperationListResult
+          name: OperationListResult
+          no-loc:
+            - OperationListResult
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.OperationsListResponse
+          name: OperationsListResponse
+          no-loc:
+            - OperationsListResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.Project
+          name: Project
+          no-loc:
+            - Project
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProjectListResult
+          name: ProjectListResult
+          no-loc:
+            - ProjectListResult
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProjectsCreateOrUpdateResponse
+          name: ProjectsCreateOrUpdateResponse
+          no-loc:
+            - ProjectsCreateOrUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProjectsGetResponse
+          name: ProjectsGetResponse
+          no-loc:
+            - ProjectsGetResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProjectsListByWorkspaceNextResponse
+          name: ProjectsListByWorkspaceNextResponse
+          no-loc:
+            - ProjectsListByWorkspaceNextResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProjectsListByWorkspaceResponse
+          name: ProjectsListByWorkspaceResponse
+          no-loc:
+            - ProjectsListByWorkspaceResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProjectsUpdateResponse
+          name: ProjectsUpdateResponse
+          no-loc:
+            - ProjectsUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProjectUpdateParameters
+          name: ProjectUpdateParameters
+          no-loc:
+            - ProjectUpdateParameters
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.ProvisioningState
+          name: ProvisioningState
+          no-loc:
+            - ProvisioningState
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.Resource
+          name: Resource
+          no-loc:
+            - Resource
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.StorageAccountProperties
+          name: StorageAccountProperties
+          no-loc:
+            - StorageAccountProperties
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.Workspace
+          name: Workspace
+          no-loc:
+            - Workspace
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.WorkspaceListResult
+          name: WorkspaceListResult
+          no-loc:
+            - WorkspaceListResult
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.WorkspacesCreateOrUpdateResponse
+          name: WorkspacesCreateOrUpdateResponse
+          no-loc:
+            - WorkspacesCreateOrUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.WorkspacesGetResponse
+          name: WorkspacesGetResponse
+          no-loc:
+            - WorkspacesGetResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.WorkspacesListByAccountsNextResponse
+          name: WorkspacesListByAccountsNextResponse
+          no-loc:
+            - WorkspacesListByAccountsNextResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.WorkspacesListByAccountsResponse
+          name: WorkspacesListByAccountsResponse
+          no-loc:
+            - WorkspacesListByAccountsResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.WorkspacesUpdateResponse
+          name: WorkspacesUpdateResponse
+          no-loc:
+            - WorkspacesUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-machinelearningexperimentation.MLTeamAccountManagementModels.WorkspaceUpdateParameters
+          name: WorkspaceUpdateParameters
+          no-loc:
+            - WorkspaceUpdateParameters
+          items: []
+    - uid: '@azure/arm-machinelearningexperimentation.Operations'
+      name: Operations
+      no-loc:
+        - Operations
+      items: []
+    - uid: '@azure/arm-machinelearningexperimentation.Projects'
+      name: Projects
+      no-loc:
+        - Projects
+      items: []
+    - uid: '@azure/arm-machinelearningexperimentation.Workspaces'
+      name: Workspaces
+      no-loc:
+        - Workspaces
+      items: []
 - name: '@azure/arm-mediaservices'
   no-loc:
     - '@azure/arm-mediaservices'
@@ -25542,6 +26209,279 @@
       no-loc:
         - VideoType
       items: []
+- name: '@azure/arm-visualstudio'
+  no-loc:
+    - '@azure/arm-visualstudio'
+  items:
+    - name: Overview
+      uid: '@azure/arm-visualstudio'
+    - uid: '@azure/arm-visualstudio.Accounts'
+      name: Accounts
+      no-loc:
+        - Accounts
+      items: []
+    - uid: '@azure/arm-visualstudio.Extensions'
+      name: Extensions
+      no-loc:
+        - Extensions
+      items: []
+    - uid: '@azure/arm-visualstudio.Operations'
+      name: Operations
+      no-loc:
+        - Operations
+      items: []
+    - uid: '@azure/arm-visualstudio.Projects'
+      name: Projects
+      no-loc:
+        - Projects
+      items: []
+    - uid: '@azure/arm-visualstudio.VisualStudioResourceProviderClient'
+      name: VisualStudioResourceProviderClient
+      no-loc:
+        - VisualStudioResourceProviderClient
+      items: []
+    - uid: '@azure/arm-visualstudio.VisualStudioResourceProviderClientContext'
+      name: VisualStudioResourceProviderClientContext
+      no-loc:
+        - VisualStudioResourceProviderClientContext
+      items: []
+    - uid: '@azure/arm-visualstudio.VisualStudioResourceProviderMappers'
+      name: VisualStudioResourceProviderMappers
+      no-loc:
+        - VisualStudioResourceProviderMappers
+      items: []
+    - name: VisualStudioResourceProviderModels
+      no-loc:
+        - VisualStudioResourceProviderModels
+      items:
+        - name: Overview
+          uid: '@azure/arm-visualstudio.VisualStudioResourceProviderModels'
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountResource
+          name: AccountResource
+          no-loc:
+            - AccountResource
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountResourceListResult
+          name: AccountResourceListResult
+          no-loc:
+            - AccountResourceListResult
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountResourceRequest
+          name: AccountResourceRequest
+          no-loc:
+            - AccountResourceRequest
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountsCheckNameAvailabilityResponse
+          name: AccountsCheckNameAvailabilityResponse
+          no-loc:
+            - AccountsCheckNameAvailabilityResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountsCreateOrUpdateResponse
+          name: AccountsCreateOrUpdateResponse
+          no-loc:
+            - AccountsCreateOrUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountsGetResponse
+          name: AccountsGetResponse
+          no-loc:
+            - AccountsGetResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountsListByResourceGroupResponse
+          name: AccountsListByResourceGroupResponse
+          no-loc:
+            - AccountsListByResourceGroupResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountsUpdateResponse
+          name: AccountsUpdateResponse
+          no-loc:
+            - AccountsUpdateResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.AccountTagRequest
+          name: AccountTagRequest
+          no-loc:
+            - AccountTagRequest
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.BaseResource
+          name: BaseResource
+          no-loc:
+            - BaseResource
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.CheckNameAvailabilityParameter
+          name: CheckNameAvailabilityParameter
+          no-loc:
+            - CheckNameAvailabilityParameter
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.CheckNameAvailabilityResult
+          name: CheckNameAvailabilityResult
+          no-loc:
+            - CheckNameAvailabilityResult
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.CloudError
+          name: CloudError
+          no-loc:
+            - CloudError
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionResource
+          name: ExtensionResource
+          no-loc:
+            - ExtensionResource
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionResourceListResult
+          name: ExtensionResourceListResult
+          no-loc:
+            - ExtensionResourceListResult
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionResourcePlan
+          name: ExtensionResourcePlan
+          no-loc:
+            - ExtensionResourcePlan
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionResourceRequest
+          name: ExtensionResourceRequest
+          no-loc:
+            - ExtensionResourceRequest
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionsCreateResponse
+          name: ExtensionsCreateResponse
+          no-loc:
+            - ExtensionsCreateResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionsGetResponse
+          name: ExtensionsGetResponse
+          no-loc:
+            - ExtensionsGetResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionsListByAccountResponse
+          name: ExtensionsListByAccountResponse
+          no-loc:
+            - ExtensionsListByAccountResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ExtensionsUpdateResponse
+          name: ExtensionsUpdateResponse
+          no-loc:
+            - ExtensionsUpdateResponse
+          items: []
+        - uid: '@azure/arm-visualstudio.VisualStudioResourceProviderModels.Operation'
+          name: Operation
+          no-loc:
+            - Operation
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.OperationListResult
+          name: OperationListResult
+          no-loc:
+            - OperationListResult
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.OperationProperties
+          name: OperationProperties
+          no-loc:
+            - OperationProperties
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.OperationsListResponse
+          name: OperationsListResponse
+          no-loc:
+            - OperationsListResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectResource
+          name: ProjectResource
+          no-loc:
+            - ProjectResource
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectResourceListResult
+          name: ProjectResourceListResult
+          no-loc:
+            - ProjectResourceListResult
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsBeginCreateOptionalParams
+          name: ProjectsBeginCreateOptionalParams
+          no-loc:
+            - ProjectsBeginCreateOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsBeginCreateResponse
+          name: ProjectsBeginCreateResponse
+          no-loc:
+            - ProjectsBeginCreateResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsCreateOptionalParams
+          name: ProjectsCreateOptionalParams
+          no-loc:
+            - ProjectsCreateOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsCreateResponse
+          name: ProjectsCreateResponse
+          no-loc:
+            - ProjectsCreateResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsGetJobStatusOptionalParams
+          name: ProjectsGetJobStatusOptionalParams
+          no-loc:
+            - ProjectsGetJobStatusOptionalParams
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsGetJobStatusResponse
+          name: ProjectsGetJobStatusResponse
+          no-loc:
+            - ProjectsGetJobStatusResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsGetResponse
+          name: ProjectsGetResponse
+          no-loc:
+            - ProjectsGetResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsListByResourceGroupResponse
+          name: ProjectsListByResourceGroupResponse
+          no-loc:
+            - ProjectsListByResourceGroupResponse
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.ProjectsUpdateResponse
+          name: ProjectsUpdateResponse
+          no-loc:
+            - ProjectsUpdateResponse
+          items: []
+        - uid: '@azure/arm-visualstudio.VisualStudioResourceProviderModels.Resource'
+          name: Resource
+          no-loc:
+            - Resource
+          items: []
+        - uid: >-
+            @azure/arm-visualstudio.VisualStudioResourceProviderModels.VisualStudioResourceProviderClientOptions
+          name: VisualStudioResourceProviderClientOptions
+          no-loc:
+            - VisualStudioResourceProviderClientOptions
+          items: []
 - name: '@azure/arm-voiceservices'
   no-loc:
     - '@azure/arm-voiceservices'

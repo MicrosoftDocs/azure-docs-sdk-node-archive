@@ -59,13 +59,13 @@
     landingPageType: Service
     items:
     - name: Anomaly Detector (deprecated)
-      href: ~/docs-ref-services/legacy/ai-anomaly-detector-readme.md
-      children:
-      - '@azure/ai-anomaly-detector'
-    - name: Anomaly Detector (deprecated)
       children:
       - '@azure/cognitiveservices-anomalydetector'
       landingPageType: Service
+    - name: Anomaly Detector (deprecated)
+      href: ~/docs-ref-services/legacy/ai-anomaly-detector-readme.md
+      children:
+      - '@azure/ai-anomaly-detector'
     - name: Form Recognizer (deprecated)
       children:
       - '@azure/cognitiveservices-formrecognizer'
@@ -171,6 +171,20 @@
       - name: Resource Management - Operations (deprecated)
         children:
         - azure-arm-operations
+        landingPageType: Service
+  - name: Machine Learning
+    href: ~/docs-ref-services/legacy/machine-learning.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Machine Learning Compute (deprecated)
+        children:
+        - '@azure/arm-machinelearningcompute'
+        landingPageType: Service
+      - name: Resource Management - Machine Learning Experimentation (deprecated)
+        children:
+        - '@azure/arm-machinelearningexperimentation'
         landingPageType: Service
   - name: Media Services
     href: ~/docs-ref-services/legacy/media-services.md
@@ -352,6 +366,16 @@
         href: ~/docs-ref-services/legacy/arm-videoanalyzer-readme.md
         children:
         - '@azure/arm-videoanalyzer'
+  - name: Visual Studio
+    href: ~/docs-ref-services/legacy/visual-studio.md
+    landingPageType: Service
+    items:
+    - name: Management
+      items:
+      - name: Resource Management - Visual Studio (deprecated)
+        children:
+        - '@azure/arm-visualstudio'
+        landingPageType: Service
   - name: Voice Services
     href: ~/docs-ref-services/legacy/voice-services.md
     landingPageType: Service
